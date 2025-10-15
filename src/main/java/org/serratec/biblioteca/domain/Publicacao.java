@@ -10,7 +10,7 @@ import jakarta.validation.constraints.Size;
 public class Publicacao {
     
     @NotBlank(message = "O autor não pode ficar vazio")
-    @Size(max = 25)
+    @Size(max = 25, message = "O autor não pode ter mais de 25 caracteres")
     private String autor;
 
     private LocalDate dataPublicacao;

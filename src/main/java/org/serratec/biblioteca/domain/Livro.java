@@ -18,7 +18,7 @@ public class Livro {
     private Long id;
 
     @NotBlank(message = "O título não pode estar vazio")
-    @Size(max = 40)
+    @Size(max = 40, message = "O título não pode ter mais de 40 caracteres")
     private String titulo;
 
     @NotNull(message = "A quantidade de páginas não pode ser nula")
